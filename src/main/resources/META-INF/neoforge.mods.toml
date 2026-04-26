@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="cuboidclearer"
+version="1.0.0"
+displayName="Cuboid Clearer"
+description="A powerful building utility mod. Select a cuboid region, then clear or fill it instantly."
+authors="hungr1yuri"
+displayURL="https://github.com/hungr1yuri/CuboidClearer-NeoForge"
+
+[[dependencies.cuboidclearer]]
+modId="neoforge"
+mandatory=true
+versionRange="[26.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.cuboidclearer]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.1.2,)"
+ordering="NONE"
+side="BOTH"
