@@ -6,9 +6,10 @@ license="MIT"
 modId="cuboidclearer"
 version="1.0.0"
 displayName="Cuboid Clearer"
-description="A powerful building utility mod. Select a cuboid region, then clear or fill it instantly."
+description="Select two corners, then clear or fill the whole area in one command. Includes a 3x3 hammer mode for faster mining."
 authors="hungr1yuri"
 displayURL="https://github.com/hungr1yuri/CuboidClearer-NeoForge"
+logoFile="pack.png"
 
 [[dependencies.cuboidclearer]]
 modId="neoforge"
